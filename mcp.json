@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "eilla-data": {
+      "url": "https://data.eilla.ai/mcp"
+    }
+  }
+}
