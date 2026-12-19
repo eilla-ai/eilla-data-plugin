@@ -9,7 +9,6 @@ public sources, and every answer links to the deal on [Eilla Data](https://data.
 - [What it is](#what-it-is)
 - [Example prompts](#example-prompts)
 - [Installation](#installation)
-- [What's inside](#whats-inside)
 - [Links](#links)
 
 ## What it is
@@ -198,22 +197,6 @@ https://data.eilla.ai/mcp
 </details>
 
 Step-by-step help for each assistant is also on [data.eilla.ai](https://data.eilla.ai/#mcp).
-
-## What's inside
-
-This repository holds no code: only the files each assistant reads to add the Eilla Data MCP server,
-`https://data.eilla.ai/mcp`.
-
-- `.claude-plugin/`: the Claude Code plugin and its marketplace.
-- `.codex-plugin/` and `.agents/plugins/marketplace.json`: the Codex plugin and its marketplace.
-- `.mcp.json`: the server, as Claude Code and Codex read it.
-- `.cursor-plugin/plugin.json` and `mcp.json`: the Cursor (Grok Build) plugin and its server.
-- `gemini-extension.json`: the Gemini CLI extension.
-- `.antigravity-plugin/plugin.json` and `mcp_config.json`: the Antigravity plugin and its server.
-- `.opencode/INSTALL.md`: the steps OpenCode follows to add the server.
-- `assets/`: the Eilla logo.
-
-Every Eilla Data tool only reads data: none of them changes anything.
 
 ## Links
 
