@@ -98,14 +98,7 @@ claude mcp add --transport http --scope user eilla-data https://data.eilla.ai/mc
 </details>
 
 <details>
-<summary>Codex plugin</summary>
-
-```bash
-codex plugin marketplace add eilla-ai/eilla-data-plugin
-codex plugin add eilla-data@eilla-data
-```
-
-Start a new Codex session afterwards. Or add the server alone and sign in:
+<summary>Codex</summary>
 
 ```bash
 codex mcp add eilla-data --url https://data.eilla.ai/mcp
@@ -148,7 +141,9 @@ It opens the sign-in in your browser the first time you use it. You can also typ
 gemini extensions install https://github.com/eilla-ai/eilla-data-plugin
 ```
 
-`gemini extensions update eilla-data` upgrades it later.
+Run it in your terminal, not inside Gemini CLI. Then type `/mcp auth eilla-data` in Gemini CLI to sign in; it opens
+your browser, so it needs a machine with one (not a remote SSH session). `gemini extensions update eilla-data` upgrades
+it later.
 
 </details>
 
