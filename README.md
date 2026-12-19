@@ -9,9 +9,40 @@ buyers are most active, and what deals were valued at. Every answer links to the
 
 One remote MCP server, `eilla-data`, at `https://data.eilla.ai/mcp` (`mcp.json`). Its tools only read data.
 
-## Setup
+## Install
 
-Install the plugin, then sign in with a free Eilla Data account when Cursor asks. There's no API key to set.
+There's no API key: each assistant asks you to sign in with a free Eilla Data account the first time.
+
+**Cursor (Grok Build)**: install this plugin from the Marketplace, or choose Add to Grok Build on
+[its directory page](https://grok-build.directory/plugins/eilla-data).
+
+**Claude**: open [Eilla Data in Claude's connector directory](https://claude.ai/directory/eilla-data) and choose Connect.
+
+**Claude Code**:
+
+```bash
+claude mcp add --transport http --scope user eilla-data https://data.eilla.ai/mcp
+```
+
+Then type `/mcp` to sign in.
+
+**VS Code**: add this to your `mcp.json`:
+
+```json
+{
+  "servers": {
+    "eilla-data": { "type": "http", "url": "https://data.eilla.ai/mcp" }
+  }
+}
+```
+
+**ChatGPT and any other MCP client**: add a remote MCP server with this address, then sign in:
+
+```
+https://data.eilla.ai/mcp
+```
+
+Step-by-step for each assistant: https://data.eilla.ai/#mcp
 
 ## Try asking
 
