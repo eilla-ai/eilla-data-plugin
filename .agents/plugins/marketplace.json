@@ -1,0 +1,12 @@
+{
+  "name": "eilla-data",
+  "interface": { "displayName": "Eilla Data" },
+  "plugins": [
+    {
+      "name": "eilla-data",
+      "source": { "source": "url", "url": "https://github.com/eilla-ai/eilla-data-plugin.git", "ref": "main" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Research"
+    }
+  ]
+}

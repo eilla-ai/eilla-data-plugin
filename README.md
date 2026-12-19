@@ -22,7 +22,8 @@ There's no API key to copy anywhere: each assistant opens the Eilla Data sign-in
 
 ## Installation
 
-Installation differs by assistant. If you use more than one, add Eilla Data to each of them.
+Installation differs by assistant. If you use more than one, add Eilla Data to each of them. Every one asks you to
+sign in with a free Eilla Data account the first time.
 
 ### Claude
 
@@ -43,35 +44,52 @@ Custom MCP servers are on ChatGPT on the web, for Business, Enterprise and Edu w
 https://data.eilla.ai/mcp
 ```
 
-### Claude Code
+<details>
+<summary>Claude Code plugin</summary>
 
-- Add the server:
+Run this inside Claude Code:
+
+```
+/plugin install eilla-data --marketplace eilla-ai/eilla-data-plugin
+```
+
+On older versions, add the marketplace first:
+
+```
+/plugin marketplace add eilla-ai/eilla-data-plugin
+/plugin install eilla-data@eilla-data
+```
+
+Then type `/mcp` to sign in. Or skip the plugin and add the server alone:
 
 ```bash
 claude mcp add --transport http --scope user eilla-data https://data.eilla.ai/mcp
 ```
 
-- Then type `/mcp` in Claude Code to sign in.
+</details>
 
-### Codex
+<details>
+<summary>Codex plugin</summary>
 
-- Add the server:
+```bash
+codex plugin marketplace add eilla-ai/eilla-data-plugin
+codex plugin add eilla-data@eilla-data
+```
+
+Start a new Codex session afterwards. Or add the server alone and sign in:
 
 ```bash
 codex mcp add eilla-data --url https://data.eilla.ai/mcp
-```
-
-- Sign in:
-
-```bash
 codex mcp login eilla-data
 ```
 
-### Cursor (Grok Build)
+</details>
 
-- Install this plugin from the Cursor Marketplace, or choose **Add to Grok Build** on
-  [its directory page](https://grok-build.directory/plugins/eilla-data).
-- Or add it to `~/.cursor/mcp.json` yourself:
+<details>
+<summary>Cursor (Grok Build)</summary>
+
+Install Eilla Data from the Cursor Marketplace, or choose **Add to Grok Build** on
+[its directory page](https://grok-build.directory/plugins/eilla-data). Or add it to `~/.cursor/mcp.json` yourself:
 
 ```json
 {
@@ -81,49 +99,62 @@ codex mcp login eilla-data
 }
 ```
 
-### Grok Build CLI
+</details>
 
-- Add the server:
+<details>
+<summary>Grok Build CLI</summary>
 
 ```bash
 grok mcp add --transport http eilla-data https://data.eilla.ai/mcp
 ```
 
-- It opens the sign-in in your browser the first time you use it. You can also type `/mcps` and press `i` on
-  `eilla-data`.
+It opens the sign-in in your browser the first time you use it. You can also type `/mcps` and press `i` on `eilla-data`.
 
-### Antigravity
+</details>
 
-- Add the server:
+<details>
+<summary>Gemini CLI extension</summary>
+
+```bash
+gemini extensions install https://github.com/eilla-ai/eilla-data-plugin
+```
+
+`gemini extensions update eilla-data` upgrades it later.
+
+</details>
+
+<details>
+<summary>Antigravity</summary>
 
 ```bash
 agy mcp add --type http eilla-data https://data.eilla.ai/mcp
 ```
 
-- Then type `/mcp`, pick `eilla-data` and choose **Authenticate**.
-- In the app: **Plugins → Installed → MCP Servers → + → Custom**, paste the address, then **Authenticate**.
+Then type `/mcp`, pick `eilla-data` and choose **Authenticate**. In the app: **Plugins → Installed → MCP Servers → + →
+Custom**, paste the address, then **Authenticate**.
 
-### OpenCode
+</details>
 
-- Add the server:
+<details>
+<summary>OpenCode</summary>
 
 ```bash
 opencode mcp add eilla-data --url https://data.eilla.ai/mcp
-```
-
-- Sign in:
-
-```bash
 opencode mcp auth eilla-data
 ```
 
-### Any other MCP client
+</details>
 
-- Add a remote MCP server (Streamable HTTP) with this address, then sign in when it asks:
+<details>
+<summary>Any other MCP client</summary>
+
+Add a remote MCP server (Streamable HTTP) with this address, then sign in when it asks:
 
 ```text
 https://data.eilla.ai/mcp
 ```
+
+</details>
 
 Step-by-step help for each assistant is also on [data.eilla.ai](https://data.eilla.ai/#mcp).
 
@@ -136,11 +167,15 @@ Step-by-step help for each assistant is also on [data.eilla.ai](https://data.eil
 
 ## What's inside
 
-This repository is the plugin for Cursor (Grok Build). It holds no code, only:
+This repository holds no code: only the files each assistant reads to add the Eilla Data MCP server,
+`https://data.eilla.ai/mcp`.
 
-- `.cursor-plugin/plugin.json`: the plugin's name, description and logo.
-- `mcp.json`: the one MCP server, `eilla-data`, at `https://data.eilla.ai/mcp`.
-- `assets/logo.svg`: the Eilla logo.
+- `.claude-plugin/`: the Claude Code plugin and its marketplace.
+- `.codex-plugin/` and `.agents/plugins/marketplace.json`: the Codex plugin and its marketplace.
+- `.mcp.json`: the server, as Claude Code and Codex read it.
+- `.cursor-plugin/plugin.json` and `mcp.json`: the Cursor (Grok Build) plugin and its server.
+- `gemini-extension.json`: the Gemini CLI extension.
+- `assets/`: the Eilla logo.
 
 Every Eilla Data tool only reads data: none of them changes anything.
 
