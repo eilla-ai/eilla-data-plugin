@@ -6,19 +6,49 @@ public sources, and every answer links to the deal on [Eilla Data](https://data.
 
 ## Table of Contents
 
-- [How it works](#how-it-works)
+- [What it is](#what-it-is)
+- [Example prompts](#example-prompts)
 - [Installation](#installation)
-- [Try asking](#try-asking)
 - [What's inside](#whats-inside)
 - [Links](#links)
 
-## How it works
+## What it is
 
-Eilla Data is a remote MCP server at `https://data.eilla.ai/mcp`. You add it to your assistant once, sign in with a free
-Eilla Data account, and then ask in plain words. Your assistant picks the right tool, and the answer comes back with the
-figures, the deals behind them and links to check each one.
+Eilla Data is a remote MCP server at `https://data.eilla.ai/mcp`, built on the same data as
+[data.eilla.ai](https://data.eilla.ai). Once it's added to your assistant, you can ask about:
 
-There's no API key to copy anywhere: each assistant opens the Eilla Data sign-in the first time you use it.
+- **Funding rounds**: who raised, how much, at which stage, and who led.
+- **Acquisitions**: who bought whom, and which buyers are most active.
+- **Valuations**: revenue and other multiples by sector and year.
+- **Companies, investors and buyers**: counts, rankings and the deals behind them.
+
+You add it once, sign in with a free Eilla Data account, then ask in plain words. Your assistant picks the right tool,
+and the answer comes back with the figures, the deals behind them and links to check each one. There's no API key to
+copy anywhere, and every tool only reads data.
+
+## Example prompts
+
+**Funding**
+
+- Which legal tech companies raised a Series B in Europe in 2025?
+- What were the largest cybersecurity funding rounds this year?
+- How much did climate tech companies raise each year since 2021?
+
+**M&A**
+
+- Which buyers made the most legal tech acquisitions in 2025?
+- What did Clio acquire, and when?
+- Show me recent fintech acquisitions in the UK.
+
+**Valuations**
+
+- What are typical revenue multiples for fintech deals?
+- How have developer tools acquisition multiples changed since 2021?
+
+**Investors**
+
+- Which investors back the most climate tech companies?
+- Who led the most AI rounds in 2025?
 
 ## Installation
 
@@ -168,13 +198,6 @@ https://data.eilla.ai/mcp
 </details>
 
 Step-by-step help for each assistant is also on [data.eilla.ai](https://data.eilla.ai/#mcp).
-
-## Try asking
-
-- Which buyers made the most legal tech acquisitions in 2025?
-- What are typical revenue multiples for fintech deals?
-- Which investors back the most climate tech companies?
-- What were the largest cybersecurity funding rounds this year?
 
 ## What's inside
 
