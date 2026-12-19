@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "eilla-data",
+  "displayName": "Eilla Data",
+  "version": "1.0.0",
+  "description": "Funding rounds, acquisitions and valuation multiples for private tech companies across 48 sectors, from public sources. Every answer links to the deal and its source.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which buyers made the most legal tech acquisitions in 2025?",
+    "What are typical revenue multiples for fintech deals?",
+    "Which investors back the most climate tech companies?"
+  ],
+  "author": { "name": "Eilla", "url": "https://data.eilla.ai" },
+  "homepage": "https://data.eilla.ai",
+  "repository": "https://github.com/eilla-ai/eilla-data-plugin",
+  "keywords": ["funding", "venture capital", "m&a", "acquisitions", "valuations", "investors", "market research", "startups"]
+}

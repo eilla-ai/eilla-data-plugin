@@ -124,19 +124,30 @@ gemini extensions install https://github.com/eilla-ai/eilla-data-plugin
 </details>
 
 <details>
-<summary>Antigravity</summary>
+<summary>Antigravity plugin</summary>
+
+```bash
+agy plugin install https://github.com/eilla-ai/eilla-data-plugin
+```
+
+Then type `/mcp`, pick the Eilla Data server and choose **Authenticate**. Or add the server alone:
 
 ```bash
 agy mcp add --type http eilla-data https://data.eilla.ai/mcp
 ```
 
-Then type `/mcp`, pick `eilla-data` and choose **Authenticate**. In the app: **Plugins → Installed → MCP Servers → + →
-Custom**, paste the address, then **Authenticate**.
-
 </details>
 
 <details>
 <summary>OpenCode</summary>
+
+Tell OpenCode:
+
+```text
+Fetch and follow instructions from https://raw.githubusercontent.com/eilla-ai/eilla-data-plugin/main/.opencode/INSTALL.md
+```
+
+Or run it yourself:
 
 ```bash
 opencode mcp add eilla-data --url https://data.eilla.ai/mcp
@@ -175,6 +186,8 @@ This repository holds no code: only the files each assistant reads to add the Ei
 - `.mcp.json`: the server, as Claude Code and Codex read it.
 - `.cursor-plugin/plugin.json` and `mcp.json`: the Cursor (Grok Build) plugin and its server.
 - `gemini-extension.json`: the Gemini CLI extension.
+- `.antigravity-plugin/plugin.json` and `mcp_config.json`: the Antigravity plugin and its server.
+- `.opencode/INSTALL.md`: the steps OpenCode follows to add the server.
 - `assets/`: the Eilla logo.
 
 Every Eilla Data tool only reads data: none of them changes anything.
